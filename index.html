@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zoraida F.-Rico</title>
+<meta name="description" content="Zoraida F.-Rico is an Assistant Professor in the Department of Decision Sciences at Bocconi University, working on probability, mathematical statistics and robust estimation.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono&family=Rubik:ital,wght@0,300;0,400;0,500;1,300&display=swap">
+<style>
+/* Plan: a quiet two-column homepage, light on purpose. Her name, position and university stay pinned on the left; the photo, its caption and the text
+   scroll past on the right in one 37rem column. One column on phones. Rubik Light for the name and the text, with typewriter letters (DM Mono) for
+   the email, the office and the closing note.
+   The three colours come from the photo. The page is the grey-blue of the sea. The name, the headings and the text are the dark brown of the rocks.
+   One warm accent, palo de rosa (the flowers on the dress), is kept for links inside the text.
+   No underlines and no change of weight: colour alone marks a link, which turns a shade darker while pointed at. */
+:root{--page:#c7d0d3;--ink:#2c2927;--name:#3b322b;--link:#893c50;--link-hover:#632538;--muted:#56504b;--rule:#aab5b9;--sans:"Rubik","Avenir Next","Segoe UI",system-ui,sans-serif;--mono:"DM Mono",ui-monospace,"SF Mono",Menlo,Consolas,monospace;color-scheme:light}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--page);color:var(--ink);font:300 1.0625rem/1.65 var(--sans);letter-spacing:.012em}
+a{color:var(--link);text-decoration:none;transition:color .15s ease}
+a:hover{color:var(--link-hover)}
+:focus-visible{outline:2px solid var(--link);outline-offset:3px;border-radius:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+/* The name, position and university stay pinned in a centred column on the left. On the right, the photo carries one line of practical
+   things, like a caption: the two links under its left corner, the office and the email under its right corner. */
+.site{display:grid;grid-template-columns:clamp(15rem,24vw,16.5rem) minmax(0,37rem);grid-template-areas:"id photo" "id about" "id main";justify-content:center;align-items:start;column-gap:clamp(2rem,5vw,4.5rem);padding:clamp(3rem,13vh,8rem) 1.5rem 4rem}
+.id{grid-area:id;text-align:center;padding-top:clamp(3rem,12vh,6.5rem)}
+.id h1{margin:0 0 1.35rem;font:400 2rem/1.15 var(--sans);letter-spacing:.015em;color:var(--name);text-wrap:balance}
+.id-lines{margin:0;line-height:1.45}
+.id-lines span{display:block}
+.portrait{grid-area:photo;display:block;width:100%;height:auto;background:var(--rule)}
+.about{grid-area:about;margin-top:.85rem;display:flex;flex-wrap:wrap;align-items:baseline;gap:.3rem 1.5rem}
+.id-links{margin-right:auto;display:flex;flex-wrap:wrap;gap:.4rem 1rem;font-size:.9rem}
+.id-links a{color:var(--name);font-weight:500;padding:.3rem .15rem;margin:-.3rem -.15rem}
+.id-links a:hover{color:var(--link)}
+.about-contact{margin:0;text-align:right;font:400 .78rem/1.55 var(--mono);letter-spacing:0;overflow-wrap:anywhere}
+.about-contact span{display:block}
+.main{grid-area:main;min-width:0;container-type:inline-size}
+@media (min-width:56rem) and (min-height:34rem){.id{position:sticky;top:clamp(1rem,5vh,3.5rem)}}
+@media (max-width:55.99rem){.site{grid-template-columns:minmax(0,37rem);grid-template-areas:"id" "photo" "about" "main";padding-top:3rem}.id{padding-top:0;margin-bottom:2.5rem}}
+@media (max-width:26rem){.about-contact{text-align:left}}
+</style>
+<div class="site">
+
+<header class="id">
+  <h1>Zoraida F.-Rico</h1>
+  <p class="id-lines">
+    <span>Assistant Professor</span>
+    <span>Bocconi University</span>
+  </p>
+</header>
+
+<img class="portrait" src="photo.jpg" width="1179" height="772" alt="Zoraida F.-Rico standing on rocks by the sea at dusk, with mountains behind">
+
+<div class="about">
+  <nav class="id-links" aria-label="CV and profiles">
+    <a href="cv.pdf" id="cv">CV</a>
+    <a href="https://scholar.google.com/citations?hl=en&amp;user=lud1idkAAAAJ&amp;view_op=list_works">Scholar</a>
+  </nav>
+  <p class="about-contact">
+    <span>Office 3-D2-06</span>
+    <span>zoraida.rico (at) unibocconi.it</span>
+  </p>
+</div>
+
+<main class="main">
+
+<style>
+.intro{margin-top:2.6rem}
+.intro p{margin:0 0 1.2rem;text-align:justify;-webkit-hyphens:auto;hyphens:auto;hyphenate-limit-chars:7 3 4;text-wrap:pretty}
+@container (max-width:32rem){.intro p{text-align:start;-webkit-hyphens:manual;hyphens:manual}}
+</style>
+<section class="intro" aria-label="About">
+  <p>Hi! I am an Assistant Professor in the <a href="https://dec.unibocconi.eu/">Department of Decision Sciences</a> at Bocconi University in Milan. Before joining Bocconi in 2025, I was an Acting Assistant Professor at the University of Washington in Seattle and a Postdoctoral Research Scientist in Statistics at Columbia University in New York. I received my PhD in Mathematics from the Instituto de Matemática Pura e Aplicada (<a href="https://impa.br/">IMPA</a>) in Rio de Janeiro, where I was advised by <a href="https://sites.google.com/view/roboliv/">Roberto Imbuzeiro Oliveira</a>.</p>
+  <p>I work in mathematical statistics, probability, and optimization. Much of my research focuses on robust statistics and sub-Gaussian estimation. How accurately can we estimate when the data are heavy-tailed or subject to adversarial contamination? Can we achieve optimal statistical guarantees with computationally efficient algorithms, even in high dimensions?</p>
+  <p>My current research also explores statistical estimation in metric spaces. Along the way, I have worked on concentration inequalities and PAC‑Bayesian methods for empirical processes. Minimax theory plays an important role in much of my work.</p>
+  <p>Before my PhD, I completed an MSc at IMPA and a BS in Mathematics at Universidad Mayor de San Andrés in La Paz, Bolivia. I co-founded the Seminar for Women and Trans People at IMPA and have co-organized Women in Mathematics meetings at IMPA and outreach events with OWSD-Bolivia.</p>
+</section>
+
+<style>
+.main h2{margin:4.25rem 0 1.1rem;font:400 1.45rem/1.25 var(--sans);letter-spacing:.012em;color:var(--name);text-wrap:balance}
+.news{list-style:none;margin:0;padding:0;display:grid;row-gap:.8rem}
+.news li{display:grid;grid-template-columns:6.5rem minmax(0,1fr);column-gap:1rem}
+.news li>:first-child{color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+.news p{margin:0;text-wrap:pretty}
+.news .lvl{color:var(--muted);white-space:nowrap}
+</style>
+<section id="news">
+  <h2>News</h2>
+  <ul class="news">
+    <li><time datetime="2026-12">Dec 2026</time><p>Talk at CFE-CMStatistics, HTW Berlin.</p></li>
+    <li><time datetime="2026-11">Nov 2026</time><p>“<a href="https://doi.org/10.1093/biomet/asag072">Strong log-concavity in probit regression</a>”, with Martin Chak and Giacomo Zanella, was accepted in <cite>Biometrika</cite>.</p></li>
+    <li><time datetime="2026-10">Oct 2026</time><p>Talk at the Seminario CIMPA-UCR, Universidad de Costa Rica (online).</p></li>
+  </ul>
+</section>
+
+<style>
+.papers{display:grid;row-gap:1.35rem}
+.paper p{margin:0;text-align:justify;text-wrap:pretty}
+@container (max-width:35rem){.paper p{text-align:start}}
+</style>
+<section id="research">
+  <h2>Research</h2>
+  <div class="papers">
+
+    <article class="paper">
+      <p>Martin Chak, Zoraida F. Rico and Giacomo Zanella (2026). “<a href="https://doi.org/10.1093/biomet/asag072">Strong log-concavity in probit regression</a>”. <cite>Biometrika</cite>, asag072.</p>
+    </article>
+
+    <article class="paper">
+      <p>Roberto I. Oliveira, Paulo Orenstein and Zoraida F. Rico. “<a href="https://arxiv.org/abs/2501.03694">Finite-sample properties of the trimmed mean</a>”. To appear in <cite>Annales de l’Institut Henri Poincaré, Probabilités et Statistiques</cite>.</p>
+    </article>
+
+    <article class="paper">
+      <p>Roberto I. Oliveira and Zoraida F. Rico (2024). “<a href="https://doi.org/10.1214/24-AOS2407">Improved covariance estimation: optimal robustness and sub-Gaussian guarantees under heavy tails</a>”. <cite>Annals of Statistics</cite> 52 (5), pp. 1953–1977.</p>
+    </article>
+
+    <article class="paper">
+      <p><em>Preprint.</em> Roberto I. Oliveira, Zoraida F. Rico and Philip Thompson (2026). “<a href="https://arxiv.org/abs/2611.14966">The optimization landscape of robust high-dimensional mean estimation: stability, moment adaptation, and mirror descent reweighting</a>”.</p>
+    </article>
+
+    <article class="paper">
+      <p><em>Preprint.</em> Zoraida F. Rico and Christof Schötz (2026). “<a href="https://arxiv.org/abs/2610.13362">Finite-sample bounds for Fréchet means of dependent data in metric spaces with curvature bounded above</a>”.</p>
+    </article>
+
+    <article class="paper">
+      <p><em>Preprint.</em> Roberto I. Oliveira, Zoraida F. Rico and Philip Thompson (2026). “<a href="https://arxiv.org/abs/2609.00675">Robust dimension-free estimation of simple random tensors: optimal guarantees under heavy tails and adversarial contamination</a>”.</p>
+    </article>
+
+    <article class="paper">
+      <p><em>Preprint.</em> Daniel Bartl, Gábor Lugosi, Roberto I. Oliveira and Zoraida F. Rico (2025). “<a href="https://arxiv.org/abs/2509.13606">Robust, sub-Gaussian mean estimators in metric spaces</a>”.</p>
+    </article>
+
+  </div>
+</section>
+
+<section id="teaching">
+  <h2>Recent teaching</h2>
+  <ul class="news">
+    <li><span>2025–2027</span><p>Statistical Theory&nbsp;1 <span class="lvl">(PhD)</span><br>Machine Learning <span class="lvl">(MSc)</span><br>Advanced Mathematics and Statistics, Module&nbsp;2 <span class="lvl">(BSc)</span><br>Statistics, Module&nbsp;1 <span class="lvl">(BSc)</span></p></li>
+  </ul>
+</section>
+
+<section id="activities">
+  <h2>Recent activities</h2>
+  <ul class="news">
+    <li><span>2026–2027</span><p>Co-organizer of the Statistics Seminar and the BIDSA Seminar Series at Bocconi.</p></li>
+    <li><span>2025–2027</span><p>Representative of the Department of Decision Sciences on Bocconi’s Digital Transformation and Artificial Intelligence Committee.</p></li>
+  </ul>
+</section>
+
+<style>
+.people{margin:0;text-align:justify;text-wrap:pretty}
+@container (max-width:35rem){.people{text-align:start}}
+</style>
+<section id="collaborators">
+  <h2>Collaborators</h2>
+  <p class="people">I have been lucky to work with <a href="https://scholar.google.com/citations?user=dvh3DkwAAAAJ&amp;hl=en">Christof Schötz</a>, <a href="https://sites.google.com/site/danielbartlmath/">Daniel Bartl</a>, <a href="https://www.upf.edu/web/gabor-lugosi">Gábor Lugosi</a>, <a href="https://sites.google.com/site/gzanellawebpage/home">Giacomo Zanella</a>, <a href="https://sites.google.com/view/martinchak/home">Martin Chak</a>, <a href="http://w3.impa.br/~pauloo/">Paulo Orenstein</a>, <a href="https://philipthomp.github.io">Philip Thompson</a>, and <a href="https://sites.google.com/view/roboliv/">Roberto Imbuzeiro Oliveira</a>.</p>
+</section>
+
+<style>
+.foot{margin-top:5rem;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:1.25rem 2rem;color:var(--muted);font-size:.875rem;line-height:1.55}
+.foot p{margin:0}
+.foot .thanks{margin-left:auto;text-align:right;font:400 .78rem/1.65 var(--mono);letter-spacing:0;color:var(--ink)}
+.thanks br.narrow{display:none}
+@container (max-width:25.5rem){.thanks br.narrow{display:inline}}
+@media (max-width:34rem){.foot{flex-direction:column-reverse;align-items:flex-start}.foot .thanks{margin-left:0;text-align:left}}
+</style>
+<footer class="foot">
+  <p class="thanks">Thank you for visiting. <br class="narrow">If my research interests you,<br>I’d love to hear from you.</p>
+</footer>
+
+</main>
+</div>
+
+<script>
+// The CV link opens cv.pdf once a file with that name sits next to this page. Until then a click on it does nothing.
+(function () {
+  var cv = document.getElementById("cv");
+  function off() { cv.addEventListener("click", function (e) { e.preventDefault(); }); }
+  if (location.protocol !== "file:") {
+    fetch("cv.pdf", { method: "HEAD" }).then(function (r) { if (!r.ok) off(); }).catch(off);
+  }
+})();
+</script>
+</body>
+</html>
